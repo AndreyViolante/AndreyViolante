@@ -1,0 +1,4 @@
+anthropic>=2.12,<3
+fastapi>=0.165,<1
+uvicorn[standard]>=0.54
+httpx2>=2.16

@@ -1,0 +1,155 @@
+{
+  "_comentario": "Preço base das peças para a categoria 'compacto' e horas de mão de obra. O valor final é ajustado pelos multiplicadores da categoria do veículo. 'palavras_chave' é usado só pelo analisador offline (sem IA).",
+  "servicos": [
+    {
+      "codigo": "diagnostico_eletronico",
+      "nome": "Diagnóstico eletrônico (scanner)",
+      "pecas": "0.00", "horas": "1.0",
+      "palavras_chave": ["luz da injecao", "injecao acesa", "luz do motor", "check engine", "falhando", "perdendo forca", "scanner", "luz no painel"]
+    },
+    {
+      "codigo": "troca_oleo_filtro",
+      "nome": "Troca de óleo e filtro de óleo",
+      "pecas": "210.00", "horas": "0.5",
+      "palavras_chave": ["troca de oleo", "trocar o oleo", "oleo", "revisao"]
+    },
+    {
+      "codigo": "filtro_ar_motor",
+      "nome": "Filtro de ar do motor",
+      "pecas": "60.00", "horas": "0.2",
+      "palavras_chave": ["filtro de ar", "revisao"]
+    },
+    {
+      "codigo": "filtro_cabine",
+      "nome": "Filtro de cabine (ar-condicionado)",
+      "pecas": "55.00", "horas": "0.3",
+      "palavras_chave": ["filtro de cabine", "filtro do ar condicionado", "cheiro ruim no ar"]
+    },
+    {
+      "codigo": "pastilhas_freio_dianteiras",
+      "nome": "Pastilhas de freio dianteiras",
+      "pecas": "180.00", "horas": "1.0",
+      "palavras_chave": ["freio", "frear", "freando", "pastilha", "chiado ao frear", "barulho ao frear"]
+    },
+    {
+      "codigo": "discos_freio_dianteiros",
+      "nome": "Discos de freio dianteiros (par)",
+      "pecas": "420.00", "horas": "0.8",
+      "palavras_chave": ["disco de freio", "volante treme ao frear", "trepida ao frear"]
+    },
+    {
+      "codigo": "fluido_freio",
+      "nome": "Troca do fluido de freio",
+      "pecas": "45.00", "horas": "0.7",
+      "palavras_chave": ["pedal mole", "pedal esta mole", "pedal ta mole", "freio mole", "pedal baixo", "fluido de freio", "pedal afundando"]
+    },
+    {
+      "codigo": "lonas_freio_traseiras",
+      "nome": "Lonas de freio traseiras",
+      "pecas": "160.00", "horas": "1.2",
+      "palavras_chave": ["freio traseiro", "freio de mao", "lona"]
+    },
+    {
+      "codigo": "amortecedores_dianteiros",
+      "nome": "Amortecedores dianteiros (par)",
+      "pecas": "780.00", "horas": "2.0",
+      "palavras_chave": ["amortecedor", "batendo na frente", "pulando", "barulho na suspensao", "suspensao"]
+    },
+    {
+      "codigo": "amortecedores_traseiros",
+      "nome": "Amortecedores traseiros (par)",
+      "pecas": "620.00", "horas": "1.5",
+      "palavras_chave": ["batendo atras", "amortecedor traseiro"]
+    },
+    {
+      "codigo": "buchas_bandeja",
+      "nome": "Buchas da bandeja e bieletas",
+      "pecas": "260.00", "horas": "1.5",
+      "palavras_chave": ["bucha", "bieleta", "estalo", "barulho em buraco", "tec tec"]
+    },
+    {
+      "codigo": "alinhamento_balanceamento",
+      "nome": "Alinhamento e balanceamento",
+      "pecas": "0.00", "horas": "1.0",
+      "palavras_chave": ["puxando", "alinhamento", "balanceamento", "volante torto", "volante tremendo", "pneu gastando"]
+    },
+    {
+      "codigo": "velas_ignicao",
+      "nome": "Velas de ignição (jogo)",
+      "pecas": "160.00", "horas": "0.8",
+      "palavras_chave": ["vela", "falhando", "engasgando", "motor tremendo", "marcha lenta"]
+    },
+    {
+      "codigo": "bobina_ignicao",
+      "nome": "Bobina de ignição",
+      "pecas": "320.00", "horas": "0.5",
+      "palavras_chave": ["bobina", "falha no cilindro"]
+    },
+    {
+      "codigo": "limpeza_bicos",
+      "nome": "Limpeza de bicos injetores e TBI",
+      "pecas": "60.00", "horas": "1.2",
+      "palavras_chave": ["bico", "consumo alto", "gastando muito", "tbi", "marcha lenta"]
+    },
+    {
+      "codigo": "bateria",
+      "nome": "Bateria 60Ah (com instalação)",
+      "pecas": "520.00", "horas": "0.3",
+      "palavras_chave": ["bateria", "nao pega", "nao liga", "nao da partida", "arriando"]
+    },
+    {
+      "codigo": "alternador_revisao",
+      "nome": "Revisão do alternador",
+      "pecas": "380.00", "horas": "2.0",
+      "palavras_chave": ["alternador", "luz da bateria", "bateria descarregando"]
+    },
+    {
+      "codigo": "motor_partida_revisao",
+      "nome": "Revisão do motor de partida",
+      "pecas": "350.00", "horas": "1.5",
+      "palavras_chave": ["motor de arranque", "motor de partida", "clique ao ligar"]
+    },
+    {
+      "codigo": "kit_correia_dentada",
+      "nome": "Kit correia dentada (correia + tensor)",
+      "pecas": "450.00", "horas": "3.0",
+      "palavras_chave": ["correia dentada", "correia"]
+    },
+    {
+      "codigo": "kit_embreagem",
+      "nome": "Kit de embreagem (platô, disco e rolamento)",
+      "pecas": "950.00", "horas": "4.0",
+      "palavras_chave": ["embreagem", "patinando", "marcha arranhando", "pedal da embreagem duro", "pedal da embreagem alto"]
+    },
+    {
+      "codigo": "higienizacao_ar",
+      "nome": "Higienização do ar-condicionado",
+      "pecas": "40.00", "horas": "0.7",
+      "palavras_chave": ["cheiro ruim", "mofo", "higienizacao"]
+    },
+    {
+      "codigo": "recarga_gas_ar",
+      "nome": "Recarga de gás do ar-condicionado",
+      "pecas": "180.00", "horas": "1.0",
+      "palavras_chave": ["ar condicionado", "ar nao gela", "nao esta gelando", "gas do ar"]
+    },
+    {
+      "codigo": "bomba_dagua",
+      "nome": "Bomba d'água",
+      "pecas": "280.00", "horas": "2.0",
+      "palavras_chave": ["bomba dagua", "vazando agua", "vazamento de agua"]
+    },
+    {
+      "codigo": "arrefecimento_aditivo",
+      "nome": "Troca do líquido de arrefecimento",
+      "pecas": "90.00", "horas": "0.6",
+      "palavras_chave": ["esquentando", "superaquecendo", "temperatura alta", "ferveu", "aditivo", "radiador"]
+    },
+    {
+      "codigo": "coxim_motor",
+      "nome": "Coxim do motor",
+      "pecas": "280.00", "horas": "1.5",
+      "palavras_chave": ["coxim", "motor balancando", "tranco ao engatar", "vibracao ao arrancar"]
+    }
+  ]
+}

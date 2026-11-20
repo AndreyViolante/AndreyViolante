@@ -1,0 +1,9 @@
+{
+  "nome": "Auto Center Exemplo",
+  "endereco": "Rua Exemplo, 123 - Centro",
+  "horario": "Seg a Sex 8h-18h | Sáb 8h-12h",
+  "valor_hora_mao_de_obra": "120.00",
+  "desconto_pix_percentual": "5",
+  "validade_dias": 7,
+  "garantia_meses": 3
+}

@@ -6,6 +6,8 @@ com os serviços, os valores e botões para agendar ou falar com um atendente.
 
 ![Como a conversa aparece no WhatsApp](docs/preview.png)
 
+🎬 **Vídeo de demonstração (31 s, vertical):** [docs/demo.mp4](docs/demo.mp4)
+
 ## Como funciona
 
 ```
@@ -48,6 +50,7 @@ Resposta formatada + botões (Agendar · Atendente · Novo orçamento)
 | `app/simulador.py` | Chat no terminal para testar sem WhatsApp |
 | `data/*.json` | **Tabela de preços**, modelos de carro e dados da oficina |
 | `docs/gerar_preview.py` | Gera a imagem acima a partir do código real |
+| `docs/gerar_video.py` | Gera o vídeo de demonstração (precisa de `ffmpeg`) |
 
 ---
 

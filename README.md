@@ -1,7 +1,7 @@
 ## Olá, eu sou o Andrey 👋
 
 Estudante de Engenharia de Software (6º período), focado em **full-stack com Python**, e professor de robótica desde 2023.
-Gosto de entender como um sistema funciona por dentro e construir a partir daí: fiz um compilador para um robô
+Crio software do zero, da ideia ao uso real: fiz um compilador para um robô
 sem documentação, uma assistente para alunos praticarem inglês e um sistema web em Django para várias bibliotecas.
 
 Moro em Maricá, RJ, e busco **estágio** ou vaga de **full-stack júnior**, presencial, híbrida ou remota.
